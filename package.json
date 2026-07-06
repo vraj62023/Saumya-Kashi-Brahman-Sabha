@@ -1,0 +1,15 @@
+{
+  "name": "uttarkashi-project-monorepo",
+  "version": "1.0.0",
+  "description": "Unified monorepo for the Uttarkashi Mandir Web Application",
+  "main": "backend/src/server.js",
+  "type": "module",
+  "scripts": {
+    "install-backend": "npm install --prefix backend --legacy-peer-deps",
+    "install-frontend": "npm install --prefix frontend --legacy-peer-deps",
+    "build-frontend": "npm run build --prefix frontend",
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "build": "npm run install-all && npm run build-frontend",
+    "start": "node backend/src/server.js"
+  }
+}
