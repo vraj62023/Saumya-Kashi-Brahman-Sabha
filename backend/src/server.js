@@ -4,6 +4,7 @@ import dotenv from 'dotenv';
 import connectDB from './config/db.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import fs from 'fs';
 
 // Route Imports
 import adminRoutes from './routes/adminRoutes.js';
@@ -37,12 +38,12 @@ app.use('/api/management', managementRoutes);
 app.use('/api/announcements', announcementRoutes);
 app.use('/api/temple', templeRoutes);
 
-// Serve static assets in production
-if (process.env.NODE_ENV === 'production') {
-  const __filename = fileURLToPath(import.meta.url);
-  const __dirname = path.dirname(__filename);
-  const distPath = path.join(__dirname, '../../frontend/dist');
-  
+// Serve static assets in production (or if the frontend has been built)
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const distPath = path.join(__dirname, '../../frontend/dist');
+
+if (process.env.NODE_ENV === 'production' || fs.existsSync(path.join(distPath, 'index.html'))) {
   app.use(express.static(distPath));
   
   app.get('*', (req, res) => {
