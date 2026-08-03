@@ -36,9 +36,91 @@ const templeInfoSchema = new mongoose.Schema({
     type: String,
     default: 'info@uttarkashimandir.org',
   },
-}, {
-  timestamps: true,
-});
+  aboutPage: {
+    historyEn: {
+      type: String,
+      default: '',
+    },
+    historyHi: {
+      type: String,
+      default: '',
+    },
+
+    missionEn: {
+      type: String,
+      default: '',
+    },
+    missionHi: {
+      type: String,
+      default: '',
+    },
+
+    visionEn: {
+      type: String,
+      default: '',
+    },
+    visionHi: {
+      type: String,
+      default: '',
+    },
+
+    objectives: [
+      {
+        icon: {
+          type: String,
+          default: '🌸',
+        },
+
+        titleEn: String,
+        titleHi: String,
+
+        descriptionEn: String,
+        descriptionHi: String,
+      }
+    ],
+      homePreview: {
+    titleEn: {
+      type: String,
+      default: 'Sanatan Dharma & Culture',
+    },
+    titleHi: {
+      type: String,
+      default: 'सनातन धर्म एवं संस्कृति',
+    },
+
+    descriptionEn: {
+      type: String,
+      default: '',
+    },
+
+    descriptionHi: {
+      type: String,
+      default: '',
+    },
+
+    quoteEn: {
+      type: String,
+      default: '',
+    },
+
+    quoteHi: {
+      type: String,
+      default: '',
+    },
+
+    points: [
+      {
+        en: String,
+        hi: String,
+      }
+    ]
+  }
+  },
+
+},
+  {
+    timestamps: true,
+  });
 
 const TempleInfo = mongoose.model('TempleInfo', templeInfoSchema);
 export default TempleInfo;

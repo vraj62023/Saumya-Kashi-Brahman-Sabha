@@ -26,7 +26,7 @@ router.get('/info', async (req, res) => {
 // @route   PUT /api/temple/info
 // @access  Private (Admin Only)
 router.put('/info', protect, async (req, res) => {
-  const { name, aartiTimings, address, mapCoordinatesUrl, googlePhotosUrl, phone, email } = req.body;
+  const { name, aartiTimings, address, mapCoordinatesUrl, googlePhotosUrl, phone, email, aboutPage } = req.body;
 
   try {
     let info = await TempleInfo.findOne({});
@@ -44,6 +44,18 @@ router.put('/info', protect, async (req, res) => {
     info.googlePhotosUrl = googlePhotosUrl || info.googlePhotosUrl;
     if (phone !== undefined) info.phone = phone;
     if (email !== undefined) info.email = email;
+
+    if (aboutPage) {
+      info.aboutPage = {
+        ...info.aboutPage,
+        ...aboutPage,
+
+        homePreview: {
+          ...info.aboutPage?.homePreview,
+          ...aboutPage?.homePreview,
+        },
+      };
+    }
 
     const updatedInfo = await info.save();
     res.json(updatedInfo);
