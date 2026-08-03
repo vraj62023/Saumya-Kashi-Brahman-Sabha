@@ -1,9 +1,10 @@
 import React from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { Home, Calendar, Image, Users, HeartHandshake, UserCircle, Menu, X, Bell, Languages } from 'lucide-react';
+import { Home, Calendar, Image, Users, HeartHandshake, UserCircle, Menu, X, Bell, Languages, Info } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import AnnouncementBar from '../common/AnnouncementBar';
 import FloatingDonate from '../common/FloatingDonate';
+import logo from '../../assets/logo.png';
 
 const PublicLayout = () => {
   const location = useLocation();
@@ -12,6 +13,7 @@ const PublicLayout = () => {
 
   const navItems = [
     { name: t('home'), path: '/', icon: Home },
+    { name: t('about'), path: '/about', icon: Info },
     { name: t('events'), path: '/events', icon: Bell },
     { name: t('calendar'), path: '/calendar', icon: Calendar },
     { name: t('gallery'), path: '/gallery', icon: Image },
@@ -35,17 +37,25 @@ const PublicLayout = () => {
       {/* Desktop Header */}
       <header className="sticky top-0 z-50 bg-white border-b border-stone-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-1.5 md:gap-2 shrink min-w-0">
-            <span className="text-2xl md:text-3xl animate-pulse shrink-0">🪔</span>
-            <div className="flex flex-col justify-center min-w-0">
-              <h1 className="font-serif font-bold text-sm sm:text-base md:text-xl text-stone-850 tracking-wide leading-tight md:leading-none line-clamp-2 md:line-clamp-none">
-                {t('templeTitle')}
-              </h1>
-              <p className="text-[8px] md:text-[10px] text-saffron font-bold uppercase tracking-widest mt-0.5 md:mt-1 truncate">
-                {t('templeLocation')}
-              </p>
-            </div>
-          </Link>
+         <Link to="/" className="flex items-center gap-3 min-w-0">
+  <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 shrink-0">
+    <img
+      src={logo}
+      alt="Temple Logo"
+      className="w-full h-full object-contain"
+    />
+  </div>
+
+  <div className="min-w-0">
+    <h1 className="font-serif font-bold text-sm sm:text-base md:text-xl text-stone-900 leading-tight">
+      {t("templeTitle")}
+    </h1>
+
+    <p className="text-[9px] sm:text-[10px] md:text-xs text-saffron font-semibold truncate">
+      {t("templeLocation")}
+    </p>
+  </div>
+</Link>
 
           {/* Desktop Nav */}
           <nav className="hidden lg:flex items-center gap-5">

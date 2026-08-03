@@ -14,10 +14,39 @@ const translations = {
     profile: 'सदस्य कार्ड',
     about: 'मंदिर परिचय',
     admin: 'प्रशासक',
-    
+
+    knowSaumyaKashiTitle: 'सौम्य काशी को जानें',
+    knowSaumyaKashiSubtitle: 'परंपरा में निहित और सेवा से प्रेरित, हम सांस्कृतिक विरासत के संरक्षण, शिक्षा के प्रसार, समाज सेवा और आध्यात्मिक उत्थान के लिए कार्यरत हैं।',
+
+    q1: 'सौम्य काशी क्या है?',
+    a1: 'हम उत्तरकाशी की आध्यात्मिक, सांस्कृतिक और सामाजिक विरासत को संरक्षित करने के लिए समर्पित एक सामुदायिक संगठन हैं। सेवा, शिक्षा, संस्कार और सामूहिक प्रयासों के माध्यम से हम समाज के समग्र विकास का संकल्प लेकर आगे बढ़ते हैं।',
+
+    q2: 'हमारी दृष्टि क्या है?',
+    a2: 'हम ऐसे समाज की कल्पना करते हैं जहाँ संस्कृति, शिक्षा, आध्यात्मिकता और सामाजिक उत्तरदायित्व साथ-साथ विकसित हों तथा आने वाली पीढ़ियाँ अपनी जड़ों से जुड़ी रहें।',
+
+    q3: 'हम शिक्षा के क्षेत्र में क्या करते हैं?',
+    a3: 'हम मानते हैं कि शिक्षा समाज की सबसे बड़ी शक्ति है। छात्रवृत्तियों, अध्ययन संसाधनों, मार्गदर्शन कार्यक्रमों और शैक्षणिक सहयोग के माध्यम से हम विद्यार्थियों को आगे बढ़ने के अवसर प्रदान करते हैं।',
+
+    q4: 'हम समाज सेवा कैसे करते हैं?',
+    a4: 'हम स्वास्थ्य सहायता, सामाजिक कल्याण कार्यक्रमों, जरूरतमंदों की सहायता, जन-जागरूकता अभियानों और विभिन्न सेवा कार्यों के माध्यम से समाज के उत्थान में योगदान देते हैं।',
+
+    q5: 'हम संस्कृति और विरासत का संरक्षण कैसे करते हैं?',
+    a5: 'हम उत्तरकाशी की समृद्ध परंपराओं, त्योहारों, साहित्य, संस्कारों और सांस्कृतिक आयोजनों को बढ़ावा देते हैं ताकि आने वाली पीढ़ियाँ अपनी पहचान और विरासत से जुड़ी रहें।',
+
+    q6: 'हम युवाओं को कैसे सशक्त बनाते हैं?',
+    a6: 'कौशल विकास, व्यावसायिक प्रशिक्षण, मार्गदर्शन, नेतृत्व विकास और उद्यमिता जागरूकता के माध्यम से हम युवाओं को आत्मनिर्भर और सक्षम बनने के लिए प्रेरित करते हैं।',
+
+    q7: 'आध्यात्मिकता की क्या भूमिका है?',
+    a7: 'आध्यात्मिक विकास हमारे कार्यों का केंद्र है। धार्मिक कार्यक्रमों, सत्संग, उत्सवों और सामुदायिक गतिविधियों के माध्यम से हम नैतिक जीवन, आत्मिक शांति और सामाजिक सद्भाव को बढ़ावा देते हैं।',
+
+    q8: 'आपदा या संकट के समय हम क्या करते हैं?',
+    a8: 'प्राकृतिक आपदाओं और आपात परिस्थितियों में हम राहत, पुनर्वास और सहायता कार्यों के माध्यम से प्रभावित लोगों के साथ खड़े रहते हैं।',
+
+    q9: 'आपको हमारे साथ क्यों जुड़ना चाहिए?',
+    a9: 'सौम्य काशी से जुड़कर आप संस्कृति संरक्षण, शिक्षा, समाज सेवा और सकारात्मक परिवर्तन के एक बड़े अभियान का हिस्सा बनते हैं।',
     // Hero & Home
     welcomeSub: 'उत्तराखंड का पावन धाम',
-    templeTitle: 'श्री राधा कृष्ण मंदिर',
+    templeTitle: 'सौम्य काशी ब्रह्मण सभा',
     templeLocation: 'उत्तरकाशी, उत्तराखंड',
     templeLocationDesc: 'गंगा मार्ग, उत्तरकाशी, उत्तराखंड - २४९१९३',
     heroDesc: 'हिमालय की शांत पहाड़ियों में स्थित भगवान श्रीकृष्ण और राधा रानी का यह पावन धाम भक्तों के लिए शांति, पूजा और सेवा का एक पवित्र केंद्र है।',
@@ -50,7 +79,7 @@ const translations = {
     phone: 'दूरभाष',
     email: 'ईमेल',
     copyright: 'सर्वाधिकार सुरक्षित।',
-    
+
     // Calendar Page
     calTitle: 'वैष्णव कैलेंडर',
     calDesc: 'एकादशी व्रत तिथियों और मुख्य हिंदू त्योहारों की समय सूची।',
@@ -68,7 +97,7 @@ const translations = {
     readMore: 'विवरण देखें',
     close: 'बंद करें',
     noEventsRecorded: 'कोई कार्यक्रम उपलब्ध नहीं है।',
-    
+
     // Gallery Page
     galDesc: 'दैनिक दर्शन, विशेष यज्ञों और मंदिर की गतिविधियों के चित्र।',
     galPhotosDesc: 'मंदिर के सभी उच्च-गुणवत्ता वाले छायाचित्रों एवं वीडियो को व्यवस्थित रूप से साझा करने के लिए हमने गूगल फोटोज एल्बम का चयन किया है। यहाँ आप तिथि के अनुसार सभी पर्वों के चित्र डाउनलोड या साझा कर सकते हैं।',
@@ -134,10 +163,38 @@ const translations = {
     profile: 'Devotee Card',
     about: 'About Us',
     admin: 'Admin',
-    
+    knowSaumyaKashiTitle: 'Know Saumya Kashi',
+    knowSaumyaKashiSubtitle: 'Rooted in tradition and driven by service, we work towards preserving cultural heritage, empowering communities, supporting education, and fostering spiritual and social well-being.',
+
+    q1: 'What is Saumya Kashi?',
+    a1: 'We are a community-driven organization dedicated to preserving the spiritual, cultural, and social heritage of Uttarkashi. Through service, education, tradition, and collective action, we strive to strengthen our roots while creating meaningful opportunities for future generations.',
+
+    q2: 'What is our vision?',
+    a2: 'We envision a society where cultural values, spiritual awareness, education, and social responsibility grow together. Our goal is to inspire positive change while preserving the timeless traditions that define our identity.',
+
+    q3: 'How do we support education?',
+    a3: 'We believe education is the strongest foundation for progress. Through scholarships, learning resources, mentorship programs, workshops, and academic support initiatives, we aim to empower students and nurture lifelong learning.',
+
+    q4: 'How do we serve society?',
+    a4: 'We actively support community welfare through charitable initiatives, healthcare assistance, aid for vulnerable individuals, social awareness programs, and efforts that promote dignity, compassion, and collective well-being.',
+
+    q5: 'How do we preserve culture and heritage?',
+    a5: 'We celebrate and promote the rich traditions of Uttarkashi through festivals, cultural programs, literature, rituals, and community gatherings. By preserving these values, we help future generations remain connected to their heritage.',
+
+    q6: 'How do we empower youth?',
+    a6: 'We encourage young minds to become leaders of tomorrow through skill development programs, vocational training, mentorship, entrepreneurship awareness, and opportunities that foster confidence and self-reliance.',
+
+    q7: 'What role does spirituality play?',
+    a7: 'Spiritual growth lies at the heart of our mission. Through religious gatherings, festivals, discourses, and community activities, we encourage ethical living, inner peace, and harmony among all members of society.',
+
+    q8: 'How do we respond during emergencies?',
+    a8: 'During natural disasters, humanitarian crises, and unforeseen emergencies, we stand with affected communities by supporting relief efforts, rehabilitation initiatives, and recovery programs with compassion and responsibility.',
+
+    q9: 'Why should you join us?',
+    a9: 'Joining Saumya Kashi means becoming part of a shared mission to preserve heritage, uplift communities, support education, promote service, and create a lasting positive impact for generations to come.',
     // Hero & Home
     welcomeSub: 'Sacred Abode of Uttarakhand',
-    templeTitle: 'Shri Radha Krishna Mandir',
+    templeTitle: 'Saumya Kashi Brahman Sabha',
     templeLocation: 'Uttarkashi, Uttarakhand',
     templeLocationDesc: 'Ganga Marg, Uttarkashi, Uttarakhand - 249193',
     heroDesc: 'Situated in the serene hills of the Himalayas near Holy River Ganges, this divine temple is a sacred center of peace, worship, and selfless service.',
@@ -188,7 +245,7 @@ const translations = {
     readMore: 'Read More',
     close: 'Close',
     noEventsRecorded: 'No events available.',
-    
+
     // Gallery Page
     galDesc: 'Photos of daily darshan, special yagyas, and temple activities.',
     galPhotosDesc: 'To share all high-quality photos and videos dynamically, we use a shared Google Photos Album. You can view, download, and share photos date-wise.',

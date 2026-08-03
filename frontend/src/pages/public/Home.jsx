@@ -9,26 +9,32 @@ import AboutPreview from '../../components/home/AboutPreview';
 import ContactPreview from '../../components/home/ContactPreview';
 import AartiTimingsParallax from '../../components/home/AartiTimingsParallax';
 import ScrollReveal from '../../components/common/ScrollReveal';
+import KnowSaumyaKashi from '../../components/home/KnowSaumyaKashi';
 
 const Home = () => {
   return (
-    <div className="flex flex-col gap-0 pb-10">
+    <div className="flex flex-col gap-0 pb-5">
       {/* 1. Hero Slideshow banner (Full-bleed breakout) */}
       <HeroSection />
 
-      {/* 2. First block of content (Centered standard grid) */}
-      <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex flex-col gap-6 md:gap-10 pt-10 md:pt-16">
-        <ScrollReveal>
-          <Introduction />
-        </ScrollReveal>
+      {/* 2a. First block of content (Centered standard grid) */}
+      <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex flex-col gap-6 md:gap-10 pt-0 md:pt-0">
 
         <ScrollReveal>
           <AboutPreview />
         </ScrollReveal>
       </div>
 
-      {/* 3. Aarti & Darshan Timings Parallax Banner (Full-bleed breakout) */}
+      {/* 2b. Aarti & Darshan Timings Parallax Banner (Full-bleed breakout) */}
       <AartiTimingsParallax />
+            {/* 3. First block of content (Centered standard grid) */}
+      <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex flex-col gap-6 md:gap-10 pt-0 md:pt-0">
+
+        <ScrollReveal>
+          <KnowSaumyaKashi />
+        </ScrollReveal>
+
+      </div>
 
       {/* 4. Second block of content (Centered standard grid) */}
       <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex flex-col gap-6 md:gap-10">

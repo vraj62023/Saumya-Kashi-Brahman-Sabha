@@ -34,6 +34,8 @@ const AdminLayout = () => {
     { name: 'Gallery Preview', path: '/admin/gallery', icon: Image },
     { name: 'Devotee Records', path: '/admin/devotees', icon: UsersRound },
     { name: 'Temple & Donation Info', path: '/admin/settings', icon: Settings },
+    { name: 'About Page Content', path: '/admin/about', icon: UsersRound },
+    {name: 'About Page Preview', path: '/admin/about-preview', icon: UsersRound },
   ];
 
   const isActive = (path) => location.pathname === path;

@@ -25,6 +25,8 @@ import TeamManager from './pages/admin/TeamManager';
 import GalleryManager from './pages/admin/GalleryManager';
 import DevoteeList from './pages/admin/DevoteeList';
 import SettingsManager from './pages/admin/SettingsManager';
+import AboutManager from './pages/admin/AboutManager';
+import AboutPreview from './pages/admin/AboutPreview';
 
 // Intermediate wrapper to apply centering margins on inner pages only
 const InnerPageWrapper = () => (
@@ -67,6 +69,8 @@ function App() {
           <Route path="gallery" element={<GalleryManager />} />
           <Route path="devotees" element={<DevoteeList />} />
           <Route path="settings" element={<SettingsManager />} />
+          <Route path="about" element={<AboutManager />} />
+          <Route path="about-preview" element={<AboutPreview />} />
         </Route>
 
         {/* Fallback redirect */}
